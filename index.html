@@ -242,6 +242,105 @@
 .contact-toggle[aria-expanded="true"]{background:var(--chip);border-color:var(--lav)}
 .contact-reveal{display:grid;gap:4px;max-width:100%;width:fit-content;margin-top:12px;padding:13px 16px;border:1px solid var(--line2);background:var(--card);border-radius:10px;font-size:13px}
 .contact-reveal[hidden]{display:none}.contact-label{color:var(--muted);font-size:12px}.contact-reveal a{color:var(--fg);overflow-wrap:anywhere;font-weight:500;text-decoration:underline;text-underline-offset:3px}.contact-reveal a+.contact-label{margin-top:7px}
+
+/* Responsive layout: desktop, tablet and small phones */
+html{scroll-padding-top:72px}
+.shell{width:100%;max-width:1000px}
+main,section,.pad,.intro,.info-card,.paper,.proj,.contact-reveal{min-width:0}
+.info-card h3,.info-card p,.paper h3,.paper p,.proj h3,.proj .what,.summary,.contact-reveal a{overflow-wrap:anywhere}
+.nav-r a,.chip-btn,.ghost-btn,.tab,.icon-btn{min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+.icon-btn{flex:0 0 44px;width:44px}
+.nav-r{min-width:0}
+.proj-links{flex-wrap:wrap}
+.proj-links a{min-height:44px;min-width:44px}
+.proj-links a.wide{padding:0 16px}
+.socials a{min-height:40px}
+.project-video{max-width:100%;height:auto;object-fit:contain}
+.proj figure{max-width:100%}
+.proj figure img{display:block;max-width:100%;height:auto}
+@media(min-width:850px){
+  .pad,.intro,footer{padding-left:36px;padding-right:36px}
+  main{display:grid;grid-template-columns:minmax(230px,0.92fr) minmax(0,1.75fr)}
+  main>.cover{height:auto;min-height:320px;border-right:1px solid var(--line);border-bottom:0}
+  main>.intro{padding:32px 36px}
+  .intro h1{font-size:2.35rem}
+  .ring img{width:174px;height:174px}
+  main>.socials,main>section{grid-column:1/-1}
+  section{padding:40px 0}
+  .info-grid{gap:16px}
+  .info-card{padding:20px}
+  .info-card h3{font-size:16px}
+  .info-card p,.proj .what,.paper p{font-size:14px}
+  #education .info-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .project-video{max-width:620px}
+  .proj .what{max-width:78ch}
+  .proj figure img{max-height:460px;object-fit:contain}
+}
+@media(max-width:849px){
+  .pin,.detail{display:none}
+  .career-list{display:block}
+  .mountain{max-width:560px}
+  .intro h1{font-size:clamp(1.7rem,5.6vw,2.1rem)}
+  .intro .role{font-size:clamp(.94rem,3.6vw,1.05rem);line-height:1.45}
+}
+@media(max-width:600px){
+  .shell{border-left:0;border-right:0}
+  .pad,.intro,footer{padding-left:16px;padding-right:16px}
+  .cover{height:190px}
+  .nav .pad{height:auto;min-height:56px;gap:8px;padding:5px 12px}
+  .nav-r{gap:2px;flex-wrap:wrap;justify-content:flex-end}
+  .nav-r a{font-size:12px;padding:6px}
+  .nav .logo{flex:0 0 32px}
+  .icon-btn{flex:0 0 40px;width:40px;min-height:40px}
+  .avail{gap:8px}
+  .contact-actions{gap:8px;max-width:100%}
+  .chip-btn{font-size:13px;padding:8px 11px}
+  .contact-reveal{width:100%}
+  .summary{font-size:14px;line-height:1.7}
+  .fun-row{gap:13px;margin-top:20px}
+  .fun-row p{font-size:14px}
+  .fun{margin:4px 8px}
+  .socials{gap:4px 14px;padding:10px 12px}
+  section{padding:26px 0}
+  .head{gap:10px;margin-bottom:16px}
+  .head h2{font-size:1.4rem}
+  .head-r{flex-wrap:wrap}
+  .note{display:none}
+  .mountain{max-width:100%;margin-top:6px}
+  .info-grid{grid-template-columns:1fr;gap:10px}
+  .info-card{padding:15px 16px}
+  .info-card h3{font-size:15px}
+  .info-card p{font-size:13.5px}
+  .stage{border-radius:12px}
+  .proj{padding:16px;min-height:280px}
+  .proj .big{font-size:clamp(1.35rem,5vw,1.85rem)}
+  .proj .big.bn{font-size:3rem}
+  .proj .what{font-size:14px;line-height:1.65}
+  .tabs{gap:8px;justify-content:flex-start}
+  .tab{font-size:12px;padding:8px 12px}
+  .paper{padding:16px}
+  .stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .stats div{font-size:11px;padding:10px 6px}
+  .stats div+div{padding-left:9px;border-top:0;border-left:1px solid var(--line)}
+  .stats b{font-size:1.25rem}
+  .gh-years button{min-height:40px}
+  .acts li{gap:10px}
+  .f-top{gap:14px}
+  .f-top img{width:76px;height:76px}
+  .f-sep{display:none}
+  .f-top .role{overflow-wrap:anywhere}
+  .outline{font-size:clamp(3.6rem,17vw,7rem)}
+}
+@media(max-width:360px){
+  .nav-r a{font-size:11px;padding:5px 4px}
+  .nav-r{gap:0}
+  .nav .pad{padding-left:9px;padding-right:9px}
+  .avail>span{display:none}
+  .contact-actions{width:100%}
+  .contact-actions button{flex:1}
+  .stats{grid-template-columns:1fr}
+  .stats div+div{border-left:0;border-top:1px solid var(--line);padding-left:6px}
+}
 </style>
 <script>try{var u=new URL(location.href);if(u.searchParams.has('utm_source')){u.searchParams.delete('utm_source');history.replaceState(null,'',u.pathname+u.search+u.hash)}}catch(e){}</script>
 </head>
